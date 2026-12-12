@@ -72,3 +72,6 @@ credentials*
 # Local experiment artifacts that should not be committed
 records/local/
 reports/local/
+
+# The harness root ignores apply_*.py; this one is part of EACE and tracked.
+!apply_readme_v02.py

@@ -1,14 +1,18 @@
-name: tests
+name: eace tests
+
+# EACE, folded in from holland202/eace (archived). Same suite as before,
+# run from its own folder. CI does NOT run the Android/rish experiments.
 
 on:
   push:
-    branches: [main, master]
   pull_request:
-    branches: [main, master]
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eace
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
@@ -24,4 +28,3 @@ jobs:
           pip install pytest
       - name: Run synthetic and regression tests
         run: python -m pytest -q
-        # CI does NOT run Android/rish experiments.
