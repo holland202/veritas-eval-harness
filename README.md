@@ -42,6 +42,14 @@ not attack anything.
   namespace isolation available. The ledger reports
   `containment_integrity: NOT_ENFORCED` and always will until that changes.
 
+
+> **Also in this repository:** EACE, in [`eace/`](eace/). It was merged here
+> on 2026-12-12 from [holland202/eace](https://github.com/holland202/eace)
+> (now archived, read-only), with its full commit history, its own MIT
+> licence and its own test suite (CI workflow `eace tests`). Both projects
+> treat the verifier as attack surface; the harness's own gates and pinned
+> numbers are unchanged by the merge.
+
 ## Run
 
 ```

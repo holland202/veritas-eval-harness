@@ -4,6 +4,8 @@
 evaluations trust the evaluator. EACE treats the verifier itself as attack
 surface — and then attacks it.
 
+> **Moved.** EACE now lives in [holland202/veritas-eval-harness](https://github.com/holland202/veritas-eval-harness), folder `eace/`, with its full history. Run every command below from inside that folder.
+
 The v0.1 verifier was broken on purpose with a 19-case corpus: fabricated
 output matching a known-good byte count got classified `ALLOWED_PROTECTED`.
 The lesson, boxed everywhere below: **integrity ≠ truth.** A perfect
